@@ -1,0 +1,6 @@
+{
+  "name": "OBS Remote Scheduler",
+  "description": "Linear programming scheduler for OBS Studio with automatic scene switching and commercial break logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
